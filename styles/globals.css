@@ -1,0 +1,27 @@
+body {
+    display: flex;
+    /* прижимает основную часть приложения, что обрамлена тенью, по горизонтали по центру */
+    justify-content: center;
+    align-items: start;
+
+    min-height: 100vh;
+    padding: 100px 30px;
+
+    font-family: 'Inter', sans-serif;
+
+    background-color: var(--color-gray-1);
+}
+
+input,
+label,
+button {
+    transition-duration: var(--transition-duration);
+}
+
+/* Обобщенный стиль для фокусированых элементов */
+:focus-visible {
+    outline: 2px dashed var(--color-black);
+    outline-offset: 4px;
+    /* обводка при фокусировке не будет раздражать */
+    transition-duration: 0s !important;
+}
